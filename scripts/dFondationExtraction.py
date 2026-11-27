@@ -38,7 +38,7 @@ print(config["credentials"]["sql_user"])
 snowflake_conn = {
     "account": config["snowflake"]["account"],
     "user": config["snowflake"]["user_snowflake"],
-    "password": os.getenv("DFONDATION"),
+    "password": config["snowflake"]["password"],
     "warehouse": config["snowflake"]["warehouse"],
     "database": config["snowflake"]["database"],
     "role": config["snowflake"]["role"],
@@ -77,7 +77,7 @@ print("Connexion SQL Server réussie")
 sf_cnx = connect(
     account=snowflake_conn["account"],
     user=snowflake_conn["user"],
-    password=snowflake_conn["password"],
+    password= snowflake_conn["password"],
     warehouse=snowflake_conn["warehouse"],
     database=snowflake_conn["database"],
     role=snowflake_conn["role"],

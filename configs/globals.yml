@@ -7,11 +7,8 @@ credentials:
   sql_server: replaceMeInLocals
   sql_port: 1433
 
-  # Facultatif : serveur lié (laisser vide si connexion directe)
-  linked_server_geobus:
-
   # Base de données cible
-  database: extract_SOI
+  database: extract_dfondation
   schema: dbo
 
   # Authentification
