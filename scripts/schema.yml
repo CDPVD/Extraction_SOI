@@ -5,10 +5,10 @@ SOI:
 
     DIM_DESCRIPTEUR:
       fields:
+        - DESCRIPTEUR_ID
         - CATEGORIE_DESCRIPTION
         - CATEGORIE_TYPE_CODE
         - CATEGORIE_TYPE_DESCRIPTION
-        - DESCRIPTEUR_CODE
         - DESCRIPTEUR_DESCRIPTION
 
     DIM_GROUPE:
@@ -16,6 +16,43 @@ SOI:
         - GROUPE_ID
         - GROUPE_CODE
         - ANNEE_SCOLAIRE
+    
+    FAIT_INTERVENTION:
+      fields:
+        - INTERVENTION_ID
+        - EMPLOYE_ID
+        - TEMPS_ID
+        - ELEVE_ID
+        - ETABLISSEMENT_TYPE
+        - DESCRIPTEUR_ID
+        - PARTAGE_ELEVES_IND
+        - PARTAGE_PARENTS_IND
+        - CREATION_HEURE
+        - ASSIGNATION_GROUPE_COMPLET_IND
+        - INFORMATIONS_COMPLEMENTAIRES
+  
+    FAIT_OBSERVATION:
+      fields:
+        - OBSERVATION_ID
+        - EMPLOYE_ID
+        - TEMPS_ID
+        - ELEVE_ID
+        - ETABLISSEMENT_TYPE
+        - DESCRIPTEUR_ID
+        - PARTAGE_ELEVES_IND
+        - PARTAGE_PARENTS_IND
+        - CREATION_HEURE
+        - ASSIGNATION_GROUPE_COMPLET_IND
+        - INFORMATIONS_COMPLEMENTAIRES
+    
+    DIM_DESCRIPTEUR:
+      fields:
+        - DESCRIPTEUR_ID
+        - CATEGORIE_DESCRIPTION
+        - CATEGORIE_TYPE_CODE
+        - DESCRIPTEUR_DESCRIPTION
+        - NATURE_CODE
+        - NATURE_DESCRIPTION
 
 SCO:
   schema: AFFAIRES_SCOLAIRE
@@ -34,3 +71,11 @@ SCO:
         - ECOLE_ID
         - ECOLE_CODE
         - ECOLE_CODE_OFFICIEL
+
+    DIM_DOSSIER:
+      fields:
+        - ELEVE_ID
+        - DOSSIER_ID
+        - ANNEE
+        - ECOLE_CODE
+        - STATUT_CODE
